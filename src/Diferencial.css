@@ -1,0 +1,236 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100;200;300;400&display=swap');
+
+.secao-diferenciais {
+  width: 100%;
+  min-height: 600px;
+  box-sizing: border-box;
+  padding: 100px 0 40px;
+  overflow: hidden;
+  background-color: #2B1033;
+  color: #FFFFFF;
+}
+
+.cabecalho-diferenciais {
+  text-align: center;
+  margin: 0 auto 34px;
+  padding: 0 24px;
+}
+
+.titulo-diferenciais {
+  margin: 0;
+  font-family: "Playwrite US Trad", cursive;
+  font-size: clamp(30px, 3.2vw, 42px);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: #FFFFFF;
+}
+
+.subtitulo-diferenciais {
+  margin: 8px 0 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #D0B8D8;
+}
+
+.grade-diferenciais {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 344px;
+  gap: 16px;
+  width: calc(100% - 64px);
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4px 2px 10px;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+}
+
+.grade-diferenciais::-webkit-scrollbar {
+  display: none;
+}
+
+.cartao-diferencial {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 344px;
+  min-height: 220px;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+  background-color: #4B3156;
+  scroll-snap-align: start;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.cartao-diferencial:hover {
+  background-color: #54375F;
+  border-color: rgba(255, 255, 255, 0.14);
+  transform: translateY(-3px);
+}
+
+.titulo-cartao-diferencial {
+  margin: 0 0 14px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.cartao-diferencial:nth-child(2) .titulo-cartao-diferencial,
+.cartao-diferencial:nth-child(3) .titulo-cartao-diferencial {
+  font-style: italic;
+}
+
+.descricao-cartao-diferencial {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: #F5EFF7;
+}
+
+.navegacao-diferenciais {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.indicador-diferenciais {
+  width: 11px;
+  height: 11px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background-color: #A995B0;
+  cursor: pointer;
+  transition:
+    width 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.indicador-diferenciais.ativo {
+  width: 28px;
+  background-color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .secao-diferenciais {
+    min-height: auto;
+    padding: 80px 0 36px;
+  }
+
+  .cabecalho-diferenciais {
+    margin-bottom: 28px;
+    padding: 0 20px;
+  }
+
+  .titulo-diferenciais {
+    font-size: clamp(28px, 5vw, 34px);
+    line-height: 1.5;
+  }
+
+  .subtitulo-diferenciais {
+    font-size: 15px;
+  }
+
+  .grade-diferenciais {
+    grid-auto-columns: min(82vw, 344px);
+    gap: 14px;
+    width: calc(100% - 32px);
+    margin: 0 auto;
+    padding: 4px 2px 10px;
+  }
+
+  .cartao-diferencial {
+    width: 100%;
+    min-height: 220px;
+    padding: 21px;
+  }
+
+  .titulo-cartao-diferencial {
+    font-size: 16px;
+  }
+
+  .descricao-cartao-diferencial {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .navegacao-diferenciais {
+    margin-top: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .secao-diferenciais {
+    padding: 60px 0 32px;
+  }
+
+  .cabecalho-diferenciais {
+    margin-bottom: 24px;
+    padding: 0 18px;
+  }
+
+  .titulo-diferenciais {
+    font-size: 27px;
+    line-height: 1.5;
+  }
+
+  .subtitulo-diferenciais {
+    font-size: 14px;
+  }
+
+  .grade-diferenciais {
+    grid-auto-columns: 86%;
+    gap: 12px;
+    width: calc(100% - 28px);
+  }
+
+  .cartao-diferencial {
+    min-height: 220px;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .titulo-cartao-diferencial {
+    margin-bottom: 13px;
+    font-size: 16px;
+  }
+
+  .descricao-cartao-diferencial {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .navegacao-diferenciais {
+    margin-top: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cartao-diferencial,
+  .indicador-diferenciais {
+    transition: none;
+  }
+}

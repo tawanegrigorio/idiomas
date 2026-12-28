@@ -1,0 +1,166 @@
+
+/* ========================================
+   SEÇÃO DO RODAPÉ
+======================================== */
+
+.secao-rodape {
+  width: 100%;
+  min-height: 282px;
+  box-sizing: border-box;
+  padding: 35px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2B0A38;
+  color: #F8F0FC;
+}
+
+/* ========================================
+   CONTEÚDO CENTRALIZADO
+======================================== */
+
+.conteudo-rodape {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* ========================================
+   TÍTULO PRINCIPAL
+======================================== */
+
+.titulo-chamada-rodape {
+  margin: 0;
+  font-family: "Playwrite US Trad", cursive;
+  font-size: 40px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: #F8F0FC;
+}
+
+/* ========================================
+   SUBTÍTULO
+======================================== */
+
+.subtitulo-chamada-rodape {
+  margin: 10px 0 0;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0;
+
+  color: #D8C6E3;
+}
+
+/* ========================================
+   BOTÃO PARA ACESSAR O FORMULÁRIO
+======================================== */
+
+.botao-chamada-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 312px;
+  min-height: 51px;
+  box-sizing: border-box;
+  margin-top: 26px;
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: #B9F078;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+
+  color: #341044;
+
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.botao-chamada-rodape:hover {
+  background-color: #C8F58F;
+}
+
+.botao-chamada-rodape:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 4px;
+}
+
+/* Rolagem suave até o formulário */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========================================
+   RESPONSIVIDADE: TABLETS
+======================================== */
+
+@media (max-width: 768px) {
+  .secao-rodape {
+    min-height: 260px;
+    padding: 40px 24px;
+  }
+
+  .titulo-chamada-rodape {
+    font-size: 32px;
+    line-height: 1.5;
+  }
+
+  .subtitulo-chamada-rodape {
+    font-size: 16px;
+  }
+
+  .botao-chamada-rodape {
+    width: 280px;
+    min-height: 48px;
+    margin-top: 24px;
+    font-size: 15px;
+  }
+}
+
+/* ========================================
+   RESPONSIVIDADE: CELULARES
+======================================== */
+
+@media (max-width: 480px) {
+  .secao-rodape {
+    min-height: 250px;
+    padding: 40px 20px;
+  }
+
+  .titulo-chamada-rodape {
+    font-size: 27px;
+    line-height: 1.6;
+  }
+
+  .subtitulo-chamada-rodape {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+
+  .botao-chamada-rodape {
+    width: 100%;
+    max-width: 312px;
+    min-height: 48px;
+    margin-top: 24px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,570 @@
+
+/* ========================================
+   SEÇÃO PRINCIPAL
+======================================== */
+
+.secao-formulario {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 70px 8% 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FAF0FF;
+  color:  #341044;
+}
+
+.secao-formulario::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 36px;
+  background-color:  #290833;
+}
+
+/* ========================================
+   LAYOUT DAS 2 COLUNAS
+======================================== */
+
+.conteudo-formulario {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(420px, 500px);
+  align-items: center;
+  column-gap: clamp(50px, 8vw, 140px);
+}
+
+/* ========================================
+   COLUNA ESQUERDA
+======================================== */
+
+.texto-apresentacao-formulario {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Rótulo superior */
+
+.rotulo-aulas-ao-vivo {
+  display: block;
+  margin: 0 0 14px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  line-height: 1.5;
+  color: #341044;
+}
+
+/* Título principal */
+
+.titulo-aprenda-agora {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: clamp(38px, 3.2vw, 52px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: #341044;
+}
+
+/* Subtítulo */
+
+.subtitulo-apresentacao {
+  margin: 16px 0 0;
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+  color:  #341044;
+}
+
+/* ========================================
+   NÍVEIS DE APRENDIZAGEM
+======================================== */
+
+.informacoes-aprendizado {
+  margin-top: 80px;
+}
+
+.titulo-niveis-aprendizado {
+  margin: 0 0 22px;
+  font-family: "Inter", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.4;
+  color:  #341044;
+}
+
+.lista-niveis-aprendizado {
+  margin: 0;
+  padding-left: 24px;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 2.1;
+  color:  #341044;
+}
+
+.lista-niveis-aprendizado li {
+  padding-left: 3px;
+  margin-bottom: 8px;
+}
+
+.lista-niveis-aprendizado li::marker {
+  color: #341044;
+}
+
+.lista-niveis-aprendizado strong {
+  font-weight: 700;
+}
+
+/* ========================================
+   CARTÃO DO FORMULÁRIO
+======================================== */
+
+.cartao-formulario {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  min-width: 0;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 35px 28px 30px;
+  border-radius: 24px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Etiqueta verde superior */
+
+.etiqueta-comecar-agora {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 170px;
+  min-height: 42px;
+  padding: 0 25px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  background-color: #B9F078;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  color:  #351044;
+}
+
+/* Introdução do formulário */
+
+.descricao-formulario {
+  margin: 0 0 28px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: center;
+  color:  #351044;
+}
+
+/* ========================================
+   ESTRUTURA DO FORMULÁRIO
+======================================== */
+
+.formulario-inscricao {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+}
+
+/* Campos de texto */
+
+.campo-formulario {
+  width: 100%;
+  height: 33px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0 18px;
+  border: 1px solid #DCE1E9;
+  border-radius: 12px;
+  outline: none;
+  background-color: #FFFFFF;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color:  #351044;
+  transition: border-color 0.2s ease;
+}
+
+.campo-formulario::placeholder {
+  color: #91A1BD;
+  opacity: 1;
+}
+
+.campo-formulario:focus {
+  border-color: #75458A;
+}
+
+/* ========================================
+   CAMPO WHATSAPP
+======================================== */
+
+.grupo-campo-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.rotulo-campo-formulario {
+  display: block;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #211727;
+}
+
+.rotulo-campo-formulario span {
+  color: #D52D42;
+  font-weight: 700;
+}
+
+/* Caixa de telefone */
+
+.campo-whatsapp {
+  width: 100%;
+  height: 34px;
+  box-sizing: border-box;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #DCE1E9;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+}
+
+.bandeira-brasil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.codigo-pais-whatsapp {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #687184;
+}
+
+.entrada-whatsapp {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: #24132B;
+}
+
+.entrada-whatsapp::placeholder {
+  color: #91A1BD;
+  opacity: 1;
+}
+
+.campo-whatsapp:focus-within {
+  border-color: #75458A;
+}
+
+/* ========================================
+   GRUPOS DE OPÇÕES
+======================================== */
+
+.grupo-opcoes-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.opcoes-lado-a-lado {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.opcao-formulario {
+  min-width: 0;
+  min-height: 35px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #DADDE5;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #241B29;
+  cursor: pointer;
+}
+
+.opcao-formulario input {
+  width: 18px;
+  height: 14px;
+  flex-shrink: 0;
+  margin: 0;
+  accent-color: #341044;
+  cursor: pointer;
+}
+
+.opcao-formulario span {
+  min-width: 0;
+}
+
+/* ========================================
+   BOTÃO ENVIAR
+======================================== */
+
+.botao-enviar-formulario {
+  width: 100%;
+  min-height: 56px;
+  flex-shrink: 0;
+  margin-bottom: 30px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 30px;
+  background-color: #290833e0;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.botao-enviar-formulario:hover {
+  background-color: #4A1B5E;
+}
+
+.botao-enviar-formulario:focus-visible {
+  outline: 3px solid #75458A;
+  outline-offset: 4px;
+}
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1000px) {
+  .secao-formulario {
+    padding: 65px 5% 80px;
+  }
+
+  .conteudo-formulario {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 440px);
+    column-gap: 40px;
+  }
+
+  .titulo-aprenda-agora {
+    font-size: 38px;
+  }
+
+  .subtitulo-apresentacao {
+    font-size: 16px;
+  }
+
+  .informacoes-aprendizado {
+    margin-top: 55px;
+  }
+
+  .titulo-niveis-aprendizado {
+    font-size: 22px;
+  }
+
+  .lista-niveis-aprendizado {
+    font-size: 13px;
+  }
+
+  .cartao-formulario {
+    padding: 48px 28px 32px;
+    height: 90vh;
+  }
+}
+
+/* ========================================
+   CELULARES
+======================================== */
+
+@media (max-width: 700px) {
+  .secao-formulario {
+    min-height: 100vh;
+    padding: 65px 22px 75px;
+  }
+
+  .conteudo-formulario {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    row-gap: 50px;
+  }
+
+  .texto-apresentacao-formulario {
+    max-width: 500px;
+  }
+
+  .rotulo-aulas-ao-vivo {
+    font-size: 18px;
+  }
+
+  .titulo-aprenda-agora {
+    font-size: 36px;
+  }
+
+  .subtitulo-apresentacao {
+    font-size: 19px;
+  }
+
+  .informacoes-aprendizado {
+    margin-top: 38px;
+
+  }
+
+  .titulo-niveis-aprendizado {
+    font-size: 22px;
+  }
+
+  .lista-niveis-aprendizado {
+    font-size: 19px;
+    line-height: 1.9;
+  }
+
+  .cartao-formulario {
+    width: 100%;
+    max-width: 500px;
+    padding: 48px 26px 30px;
+    border-radius: 20px;
+    height: 100vh;
+  }
+
+  .etiqueta-comecar-agora {
+    min-width: 175px;
+    min-height: 40px;
+    font-size: 19px;
+  }
+
+  .descricao-formulario {
+    font-size: 19px;
+  }
+
+  .formulario-inscricao {
+    gap: 16px;
+  }
+
+  .campo-formulario,
+  .campo-whatsapp {
+    height: 52px;
+  }
+
+  .campo-formulario,
+  .entrada-whatsapp,
+  .codigo-pais-whatsapp {
+    font-size: 17px;
+  }
+
+  .rotulo-campo-formulario {
+    font-size: 12px;
+  }
+
+  .opcao-formulario {
+    min-height: 48px;
+    padding: 0 10px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .opcao-formulario input {
+    width: 16px;
+    height: 16px;
+  }
+
+  .botao-enviar-formulario {
+    min-height: 52px;
+    margin-top: 18px;
+    font-size: 15px;
+  }
+}
+
+/* ========================================
+   CELULARES 
+======================================== */
+
+@media (max-width: 380px) {
+  .secao-formulario {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .titulo-aprenda-agora {
+    font-size: 32px;
+  }
+
+  .subtitulo-apresentacao {
+    font-size: 14px;
+  }
+
+  .titulo-niveis-aprendizado {
+    font-size: 19px;
+  }
+
+  .lista-niveis-aprendizado {
+    font-size: 12px;
+  }
+
+  .cartao-formulario {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .opcoes-lado-a-lado {
+    gap: 7px;
+  }
+
+  .opcao-formulario {
+    padding: 0 7px;
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .opcao-formulario input {
+    width: 14px;
+    height: 14px;
+  }
+}

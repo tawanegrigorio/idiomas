@@ -1,0 +1,476 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100;200;300;400&display=swap');
+/* ========================================
+   SEÇÃO DE PERGUNTAS FREQUENTES
+======================================== */
+
+.secao-perguntas-frequentes {
+  width: 100%;
+  min-height: 200vh;
+  box-sizing: border-box;
+  padding: 100px 6% 120px;
+  background-color: #290833;
+  color: #FFFFFF;
+}
+
+/* ========================================
+   LAYOUT PRINCIPAL
+======================================== */
+
+.conteudo-perguntas-frequentes {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: clamp(60px, 8vw, 130px);
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   COLUNA ESQUERDA
+======================================== */
+
+.apresentacao-perguntas-frequentes {
+  position: sticky;
+  top: 70px;
+  width: 100%;
+  max-width: 390px;
+  padding-top: 12px;
+}
+
+/* Rótulo superior */
+
+.rotulo-perguntas-frequentes {
+  display: block;
+  margin-bottom: 25px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  line-height: 1.6;
+
+  color: #C8F27C;
+}
+
+/* Título principal */
+
+.titulo-perguntas-frequentes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: clamp(38px, 3.6vw, 54px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+
+  color: #FFFFFF;
+}
+
+/* Nome escrito em fonte cursiva */
+
+.titulo-perguntas-frequentes span {
+  display: block;
+  align-self: center;
+  margin-top: 2px;
+  font-family: "Playwrite US Trad", cursive;
+  font-size: clamp(32px, 3.2vw, 47px);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: -1.5px;
+  color: #FFFFFF;
+}
+
+/* Texto descritivo da coluna esquerda */
+
+.descricao-perguntas-frequentes {
+  max-width: 330px;
+  margin: 25px 0 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: 0;
+
+  color: #D6C6DE;
+}
+
+/* ========================================
+   COLUNA DIREITA
+======================================== */
+
+.lista-perguntas-frequentes {
+  width: 100%;
+  min-width: 0;
+}
+
+/* ========================================
+   INTRODUÇÃO EXPANSÍVEL
+======================================== */
+
+.introducao-perguntas-frequentes {
+  padding-bottom: 26px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.botao-introducao-frequente {
+  align-items: flex-start;
+  padding-top: 0;
+}
+
+.titulo-introducao-frequente {
+  display: block;
+
+  font-family: "Playwrite US Trad", cursive;
+  font-size: clamp(25px, 2.5vw, 36px);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+
+  color: #D8C6E3;
+}
+
+/* Texto da introdução */
+
+.resposta-introducao-frequente {
+  padding-top: 15px;
+}
+
+.resposta-introducao-frequente p {
+  margin: 0 0 14px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+
+  color: #D8C6E3;
+}
+
+.resposta-introducao-frequente p:last-child {
+  margin-bottom: 0;
+}
+
+/* ========================================
+   CATEGORIAS
+======================================== */
+
+.categoria-perguntas-frequentes {
+  margin-top: 28px;
+}
+
+/* Títulos: Conversação, Planos e condições etc. */
+
+.titulo-categoria-perguntas {
+  margin: 0 0 10px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0;
+
+  color: #C8B3D3;
+}
+
+/* ========================================
+   ITEM DO ACORDEÃO
+======================================== */
+
+.item-pergunta-frequente {
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Botão da pergunta */
+
+.botao-pergunta-frequente {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  width: 100%;
+  min-height: 76px;
+  padding: 20px 0;
+
+  border: none;
+  background: transparent;
+
+  text-align: left;
+  cursor: pointer;
+
+  color: #FFFFFF;
+}
+
+/* Texto da pergunta */
+
+.texto-pergunta-frequente {
+  display: block;
+  flex: 1;
+  min-width: 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+
+  color: #FFFFFF;
+
+  transition: color 0.2s ease;
+}
+
+/* Símbolo + ou − */
+
+.simbolo-pergunta-frequente {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 1;
+
+  color: #C8F27C;
+
+  transition: transform 0.2s ease;
+}
+
+/* Efeito ao passar o mouse */
+
+.botao-pergunta-frequente:hover .texto-pergunta-frequente {
+  color: #D8C6E3;
+}
+
+.botao-pergunta-frequente:hover .simbolo-pergunta-frequente {
+  transform: scale(1.12);
+}
+
+/* Foco acessível */
+
+.botao-pergunta-frequente:focus-visible {
+  outline: 2px solid #C8F27C;
+  outline-offset: 5px;
+}
+
+/* ========================================
+   RESPOSTAS EXPANSÍVEIS
+======================================== */
+
+.resposta-pergunta-frequente {
+  padding: 0 45px 28px 0;
+
+  animation: aparecer-resposta-frequente 0.25s ease;
+}
+
+.resposta-pergunta-frequente p {
+  max-width: 850px;
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0;
+
+  color: #D8C6E3;
+}
+
+/* Realce da pergunta aberta */
+
+.pergunta-frequente-aberta .texto-pergunta-frequente {
+  color: #D8C6E3;
+}
+
+/* Animação da resposta */
+
+@keyframes aparecer-resposta-frequente {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================================
+   TELAS MÉDIAS
+======================================== */
+
+@media (max-width: 1000px) {
+  .secao-perguntas-frequentes {
+    padding: 80px 5% 100px;
+  }
+
+  .conteudo-perguntas-frequentes {
+    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.4fr);
+    gap: 45px;
+  }
+
+  .titulo-perguntas-frequentes {
+    font-size: 38px;
+  }
+
+  .titulo-perguntas-frequentes span {
+    font-size: 32px;
+  }
+
+  .descricao-perguntas-frequentes {
+    font-size: 16px;
+  }
+
+  .titulo-introducao-frequente {
+    font-size: 26px;
+  }
+
+  .texto-pergunta-frequente {
+    font-size: 17px;
+  }
+
+  .resposta-pergunta-frequente p {
+    font-size: 15px;
+  }
+}
+
+/* ========================================
+   CELULARES E TELAS ESTREITAS
+======================================== */
+
+@media (max-width: 700px) {
+  .secao-perguntas-frequentes {
+    min-height: 200vh;
+    padding: 60px 24px 90px;
+  }
+
+  .conteudo-perguntas-frequentes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 45px;
+  }
+
+  .apresentacao-perguntas-frequentes {
+    position: static;
+    max-width: 480px;
+    padding-top: 0;
+  }
+
+  .rotulo-perguntas-frequentes {
+    margin-bottom: 18px;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+  }
+
+  .titulo-perguntas-frequentes {
+    font-size: 40px;
+  }
+
+  .titulo-perguntas-frequentes span {
+    align-self: flex-start;
+    font-size: clamp(29px, 7vw, 38px);
+  }
+
+  .descricao-perguntas-frequentes {
+    max-width: 420px;
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .titulo-introducao-frequente {
+    font-size: clamp(23px, 5vw, 30px);
+  }
+
+  .resposta-introducao-frequente p {
+    font-size: 14px;
+  }
+
+  .categoria-perguntas-frequentes {
+    margin-top: 28px;
+  }
+
+  .titulo-categoria-perguntas {
+    font-size: 15px;
+  }
+
+  .botao-pergunta-frequente {
+    min-height: 72px;
+    gap: 14px;
+    padding: 18px 0;
+  }
+
+  .texto-pergunta-frequente {
+    font-size: 16px;
+  }
+
+  .simbolo-pergunta-frequente {
+    width: 26px;
+    height: 26px;
+    font-size: 27px;
+  }
+
+  .resposta-pergunta-frequente {
+    padding: 0 8px 24px 0;
+  }
+
+  .resposta-pergunta-frequente p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+/* ========================================
+   CELULARES PEQUENOS
+======================================== */
+
+@media (max-width: 380px) {
+  .secao-perguntas-frequentes {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .titulo-perguntas-frequentes {
+    font-size: 35px;
+  }
+
+  .titulo-perguntas-frequentes span {
+    font-size: 28px;
+  }
+
+  .descricao-perguntas-frequentes {
+    font-size: 15px;
+  }
+
+  .texto-pergunta-frequente {
+    font-size: 14px;
+  }
+
+  .resposta-pergunta-frequente p {
+    font-size: 13px;
+  }
+}
+
+/* ========================================
+   ACESSIBILIDADE: MOVIMENTO REDUZIDO
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .resposta-pergunta-frequente {
+    animation: none;
+  }
+
+  .botao-pergunta-frequente,
+  .texto-pergunta-frequente,
+  .simbolo-pergunta-frequente {
+    transition: none;
+  }
+}

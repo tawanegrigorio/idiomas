@@ -1,0 +1,137 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Trad:wght@100;200;300;400&display=swap');
+
+/* ===== Seção Sobre ===== */
+.secao-sobre {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 0;
+  background-color: #FAF0FF;
+}
+
+/* ===== Imagem ===== */
+.imagem-sobre {
+  margin: 30px 20px;
+  width: 45%;
+  height: 90vh;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Título ===== */
+.titulo-sobre {
+  margin-top: 30px;
+  margin-bottom: 18px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #341044;
+  font-family: "Playwrite US Trad", cursive;
+}
+
+/* ===== Textos ===== */
+.textos-sobre {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: 40px 0 0 0;
+  padding: 0 46px;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0;
+  color: #341044;
+}
+
+/* ===== Parágrafos ===== */
+.paragrafo-sobre {
+  margin: 0 0 26px;
+  padding: 0;
+}
+
+.paragrafo-sobre:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ===== Tablets ===== */
+@media (max-width: 768px) {
+  .secao-sobre {
+    flex-direction: column;
+    align-items: center;
+    min-height: auto;
+    padding: 35px 24px 55px;
+  }
+
+  .textos-sobre {
+    order: 1;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0;
+    text-align: left;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .titulo-sobre {
+    width: 100%;
+    margin: 0 0 22px;
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .paragrafo-sobre {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .imagem-sobre {
+    order: 2;
+    width: 100%;
+    height: 420px;
+    margin: 30px auto 0;
+    object-fit: cover;
+  }
+}
+
+/* ===== Celulares ===== */
+@media (max-width: 480px) {
+  .secao-sobre {
+    padding: 28px 20px 45px;
+  }
+
+  .textos-sobre {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .titulo-sobre {
+    font-size: 30px;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .paragrafo-sobre {
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  .imagem-sobre {
+    width: 100%;
+    height: 330px;
+    margin-top: 25px;
+    object-fit: cover;
+  }
+}

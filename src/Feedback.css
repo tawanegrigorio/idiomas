@@ -1,0 +1,158 @@
+
+.secao-feedback {
+  width: 100%;
+  height: 595px;
+  box-sizing: border-box;
+  background-color: #FAF0FF;
+  overflow: hidden;
+  padding: 40px 10px;
+}
+.titulo-feedback {
+  margin-bottom: 68px;
+  display: block;
+  font-size: 30px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color:  #341044;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+
+}
+.grade-avaliacoes {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 322px;
+  gap: 10px;
+  width: 100%;
+  height: 352px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  animation: deslizar-avaliacoes 1s ease-out both;
+  scroll-behavior: smooth;
+}
+
+.grade-avaliacoes::-webkit-scrollbar {
+  display: none;
+}
+
+.cartao-avaliacao {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 300px;
+  height: 252px;
+  padding: 0 15px 25px;
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  box-shadow: 0 8px 10px rgba(52, 16, 68, 0.56);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.cartao-avaliacao:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(52, 16, 68, 0.12);
+}
+
+.comentario-avaliacao {
+  margin: 28px 0 0;
+  padding: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 19px;
+  letter-spacing: 0;
+  color: #666666;
+}
+
+.identificacao-aluno {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+.nome-aluno {
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: #111111;
+}
+
+/* Animação de entrada da esquerda para a direita */
+@keyframes deslizar-avaliacoes {
+  from {
+    opacity: 0;
+    transform: translateX(-35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+  .secao-feedback {
+  height: auto;
+  min-height: 350px;
+  padding: 30px 10px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.grade-avaliacoes {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 250px;
+  overflow: visible;
+}
+
+.cartao-avaliacao {
+  display: none;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  min-height: 250px;
+  box-sizing: border-box;
+  padding: 25px 20px;
+}
+
+.cartao-avaliacao.comentario-ativo {
+  display: flex;
+  flex-direction: column;
+  animation: deslizar-avaliacoes 0.6s ease both;
+}
+
+.comentario-avaliacao {
+  margin-top: 20px;
+  font-size: 14px;
+  line-height: 19px;
+  overflow-wrap: anywhere;
+}
+}
+
+/* Respeita a preferência por movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  .cartao-avaliacao {
+    animation: none !important;
+    transition: none;
+  }
+
+  .cartao-avaliacao:hover {
+    transform: none;
+  }
+}

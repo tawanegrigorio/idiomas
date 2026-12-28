@@ -1,0 +1,30 @@
+.background-hero {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.background-hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.background-hero .video-mobile {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .background-hero .video-desktop {
+    display: none;
+  }
+
+  .background-hero .video-mobile {
+    display: block;
+  }
+}
